@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tefixer"
+version = "1.0.0"
+description = "Aerofoil geometric similarity tool"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Bix Pettus", email = "Bixpettus@gmail.com"}
+]
+dependencies = [
+  "numpy>=1.24"
+]
+keywords = ["airfoil", "aerofoil", "geometry", "similarity", "cfd"]
+
+[project.urls]
+Homepage = "https://github.com/<username>/tefixer"
+Repository = "https://github.com/<username>/tefixer"
+
+[project.scripts]
+tefixer = "tefixer.cli:main"
+
+[tool.setuptools]
+packages = ["tefixer"]

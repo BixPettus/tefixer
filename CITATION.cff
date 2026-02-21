@@ -1,0 +1,12 @@
+﻿cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata in this file."
+title: "TEFixer: Aerofoil geometric similarity tool"
+type: software
+authors:
+  - given-names: "Bix"
+    family-names: "Pettus"
+    email: "Bixpettus@gmail.com"
+version: "1.0.0"
+date-released: "2026-02-21"
+repository-code: "https://github.com/<username>/tefixer"
+url: "https://github.com/<username>/tefixer"
