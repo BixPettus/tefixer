@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 license = {text = "MIT"}
 authors = [
-  {name = "Bix Pettus", email = "Bixpettus@gmail.com"}
+  {name = "William Walker Pettus VI (Bix)", email = "Bixpettus@gmail.com"}
 ]
 dependencies = [
   "numpy>=1.24"

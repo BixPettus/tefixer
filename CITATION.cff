@@ -3,8 +3,9 @@ message: "If you use this software, please cite it using the metadata in this fi
 title: "TEFixer: Aerofoil geometric similarity tool"
 type: software
 authors:
-  - given-names: "Bix"
+  - given-names: "William Walker (Bix)"
     family-names: "Pettus"
+    name-suffix: "VI"
     email: "Bixpettus@gmail.com"
 version: "1.0.0"
 date-released: "2026-02-21"

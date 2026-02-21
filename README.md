@@ -2,6 +2,8 @@
 
 TEFixer is a lightweight Python tool for ranking aerofoil candidates by geometric similarity from coordinate files.
 
+Author: William Walker Pettus VI (Bix).
+
 ## What It Does
 
 - Reads an input aerofoil coordinate file (`.dat` or plain whitespace/comma separated `x y` rows).
