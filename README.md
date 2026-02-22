@@ -10,12 +10,12 @@ Author: William Walker Pettus VI (Bix). 2026
 
 ## Core Capabilities
 
-  -Automatic trailing-edge closure and spline correction
-  -Coordinate normalization to unit chord
-  -Surface resampling using cosine spacing
-  -Resolution refinement for low-density coordinate sets
-  -Geometric similarity ranking against reference libraries
-  -JSON export for downstream processing
+- Automatic trailing-edge closure and spline correction
+- Coordinate normalization to unit chord
+- Surface resampling using cosine spacing
+- Resolution refinement for low-density coordinate sets
+- Geometric similarity ranking against reference libraries
+- JSON export for downstream processing
 
 ## Input Format
 
