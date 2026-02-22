@@ -18,8 +18,8 @@ dependencies = [
 keywords = ["airfoil", "aerofoil", "geometry", "similarity", "cfd"]
 
 [project.urls]
-Homepage = "https://github.com/<username>/tefixer"
-Repository = "https://github.com/<username>/tefixer"
+Homepage = "https://github.com/BixPettus/tefixer"
+Repository = "https://github.com/BixPettus/tefixer"
 
 [project.scripts]
 tefixer = "tefixer.cli:main"
