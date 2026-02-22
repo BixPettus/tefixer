@@ -1,16 +1,21 @@
 ﻿# TEFixer
 
-TEFixer is a lightweight Python tool for ranking aerofoil candidates by geometric similarity from coordinate files.
+Hello Aerospace Engineers.
 
-Author: William Walker Pettus VI (Bix).
+TEFixer is a Python-based aerofoil geometry utility designed to prepare, repair, and compare coordinate-defined aerofoil profiles for CAD and CFD workflows.
+It automates common preprocessing tasks required before importing plotted aerofoil coordinates into tools such as CAD packages or ANSYS. The primary function is to close trailing-edge gaps and correct spline discontinuities so that profiles can be used directly in geometry generation without manual spreadsheet manipulation.
+In addition, TEFixer provides geometric similarity matching against reference aerofoil databases, allowing users to identify the closest published profile to an arbitrary coordinate set.
 
-## What It Does
+Author: William Walker Pettus VI (Bix). 2026
 
-- Reads an input aerofoil coordinate file (`.dat` or plain whitespace/comma separated `x y` rows).
-- Normalizes to unit chord.
-- Resamples surfaces with cosine spacing.
-- Compares the query profile against a reference library.
-- Outputs a ranked list with distance score and normalized similarity score.
+## Core Capabilities
+
+  -Automatic trailing-edge closure and spline correction
+  -Coordinate normalization to unit chord
+  -Surface resampling using cosine spacing
+  -Resolution refinement for low-density coordinate sets
+  -Geometric similarity ranking against reference libraries
+  -JSON export for downstream processing
 
 ## Input Format
 
@@ -61,18 +66,3 @@ python -m tefixer --input <path/to/query.dat> --library builtin:naca4-basic --to
 tefixer --input examples/te_gap_example.dat --library builtin:naca4-basic --topk 5 --output out/matches.json
 ```
 
-## Limitations
-
-- Purely geometric matching from coordinates; no CFD/performance prediction.
-- Accuracy depends on library quality and coordinate cleanliness.
-- Built-in library is intentionally minimal unless `builtin:naca4-grid` is used.
-- No scraping/crawling logic is included.
-
-## How It Was Used in the Aerofoil Similarity Step
-
-In the aerofoil similarity stage, TEFixer was used to:
-
-1. normalize the extracted/query aerofoil profile,
-2. compare it against a reference library of candidate aerofoils,
-3. return ranked candidates with similarity scores,
-4. carry top-ranked IDs forward for downstream review and transformation.
