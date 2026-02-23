@@ -66,3 +66,40 @@ python -m tefixer --input <path/to/query.dat> --library builtin:naca4-basic --to
 tefixer --input examples/te_gap_example.dat --library builtin:naca4-basic --topk 5 --output out/matches.json
 ```
 
+## Windows Installer Build (PyInstaller + Squirrel)
+
+This repo includes a Windows packaging script that builds a self-contained EXE and a Squirrel.Windows installer.
+
+Run from the repo root (PowerShell):
+
+```powershell
+powershell -ExecutionPolicy Bypass -File installer\build_windows_installer.ps1 -Version 1.0.0
+```
+
+Notes:
+
+- The script creates/uses a local `.venv` for packaging.
+- `requirements-build.txt` uses `PyInstaller 6.x` (Python 3.11 compatible).
+- Squirrel.Windows is installed via NuGet (`squirrel.windows`) because the GitHub release zip download is no longer consistently available.
+
+Outputs:
+
+- `dist\TEFixer\TEFixer.exe` (PyInstaller app folder)
+- `installer\out\Setup.exe` (Squirrel installer)
+- `dist\TEFixerSetup.exe` (copied installer for convenience)
+
+## Limitations
+
+- Purely geometric matching from coordinates; no CFD/performance prediction.
+- Accuracy depends on library quality and coordinate cleanliness.
+- Built-in library is intentionally minimal unless `builtin:naca4-grid` is used.
+- No scraping/crawling logic is included.
+
+## How It Was Used in the Aerofoil Similarity Step
+
+In the aerofoil similarity stage, TEFixer was used to:
+
+1. normalize the extracted/query aerofoil profile,
+2. compare it against a reference library of candidate aerofoils,
+3. return ranked candidates with similarity scores,
+4. carry top-ranked IDs forward for downstream review and transformation.

@@ -1,4 +1,4 @@
-﻿__pycache__/
+__pycache__/
 *.py[cod]
 *.egg-info/
 .venv/
@@ -6,3 +6,9 @@ build/
 dist/
 .pytest_cache/
 out/
+*.spec
+installer/release/
+installer/out/
+installer/staging/
+installer/*.log
+tools/
